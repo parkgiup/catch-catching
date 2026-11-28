@@ -1,0 +1,81 @@
+fresh_regression Counter({'PASS': 51})
+
+previous_research Counter({'PASS': 165, 'SKIP': 21, 'FAIL': 2})
+{'id': 'SYN-0017', 'text': '눈을 감고 있는데 숨을 몇 초에 한 번씩 몰아쉬어요', 'expected': ['비정상 호흡', '반응 저하'], 'active': ['비정상 호흡'], 'urgent': ['심정지 가능성: 반응과 정상 호흡을 즉시 확인. 무반응이고 정상 호흡이 없으면 공식 심폐소생술 안내 절차 우선. 사망 단정 금지.'], 'result': 'FAIL', 'note': '반응 저하'}
+{'id': 'SYN-0092', 'text': '갑자기 얼굴이 하얘지고 토할 것 같대요', 'expected': ['발한', '오심'], 'active': ['급성 발현', '오심', '창백'], 'urgent': [], 'result': 'FAIL', 'note': '발한'}
+test_auto_advance_once_and_back (test_accordion.Accordion.test_auto_advance_once_and_back) ... ok
+test_collapse_without_answer_does_not_count (test_accordion.Accordion.test_collapse_without_answer_does_not_count) ... ok
+test_extra_after_auto_advance (test_accordion.Accordion.test_extra_after_auto_advance) ... ok
+test_hold_after_auto (test_accordion.Accordion.test_hold_after_auto) ... ok
+test_one_answer_collapses_and_stays (test_accordion.Accordion.test_one_answer_collapses_and_stays) ... ok
+test_reopen_change_and_collapse (test_accordion.Accordion.test_reopen_change_and_collapse) ... ok
+test_skip_and_manual (test_accordion.Accordion.test_skip_and_manual) ... ok
+test_birth (test_common_calls.CommonCalls.test_birth) ... ok
+test_born (test_common_calls.CommonCalls.test_born) ... ok
+test_combined (test_common_calls.CommonCalls.test_combined) ... ok
+test_dispatch (test_common_calls.CommonCalls.test_dispatch) ... ok
+test_extra (test_common_calls.CommonCalls.test_extra) ... ok
+test_negatives (test_common_calls.CommonCalls.test_negatives) ... ok
+test_neonate (test_common_calls.CommonCalls.test_neonate) ... ok
+test_pain (test_common_calls.CommonCalls.test_pain) ... ok
+test_violence (test_common_calls.CommonCalls.test_violence) ... ok
+test_context (test_final.FinalReview.test_context) ... ok
+test_direct_disease (test_final.FinalReview.test_direct_disease) ... ok
+test_variants (test_final.FinalReview.test_variants) ... ok
+test_apgar_optional (test_guide.Guide.test_apgar_optional) ... ok
+test_catalog (test_guide.Guide.test_catalog) ... ok
+test_category (test_guide.Guide.test_category) ... ok
+test_cstat_optional (test_guide.Guide.test_cstat_optional) ... ok
+test_gcs_optional (test_guide.Guide.test_gcs_optional) ... ok
+test_independent_reference (test_guide.Guide.test_independent_reference) ... ok
+test_no_results_and_return (test_guide.Guide.test_no_results_and_return) ... ok
+test_pregnancy (test_guide.Guide.test_pregnancy) ... ok
+test_switch_search (test_guide.Guide.test_switch_search) ... ok
+test_synonyms (test_guide.Guide.test_synonyms) ... ok
+test_accept (test_handoff.HandoffTests.test_accept) ... ok
+test_all_specials (test_handoff.HandoffTests.test_all_specials) ... ok
+test_all_supported_categories (test_handoff.HandoffTests.test_all_supported_categories) ... ok
+test_change (test_handoff.HandoffTests.test_change) ... ok
+test_hold (test_handoff.HandoffTests.test_hold) ... ok
+test_hold_arrest_warning (test_handoff.HandoffTests.test_hold_arrest_warning) ... ok
+test_invalid (test_handoff.HandoffTests.test_invalid) ... ok
+test_manual_arrest (test_handoff.HandoffTests.test_manual_arrest) ... ok
+test_manual_special (test_handoff.HandoffTests.test_manual_special) ... ok
+test_newborn_no_adult_arrest_kit (test_handoff.HandoffTests.test_newborn_no_adult_arrest_kit) ... ok
+test_no_answer (test_handoff.HandoffTests.test_no_answer) ... ok
+test_no_match_manual (test_handoff.HandoffTests.test_no_match_manual) ... ok
+test_original_answers_preserved (test_handoff.HandoffTests.test_original_answers_preserved) ... ok
+test_other (test_handoff.HandoffTests.test_other) ... ok
+test_snapshot_and_dedup (test_handoff.HandoffTests.test_snapshot_and_dedup) ... ok
+test_urgent_preserved (test_handoff.HandoffTests.test_urgent_preserved) ... ok
+test_apgar_preserved (test_navigation.Navigation.test_apgar_preserved) ... ok
+test_guard (test_navigation.Navigation.test_guard) ... ok
+test_reset_on_edit_not_navigation (test_navigation.Navigation.test_reset_on_edit_not_navigation) ... ok
+test_round_trip (test_navigation.Navigation.test_round_trip) ... ok
+test_stale_snapshot (test_navigation.Navigation.test_stale_snapshot) ... ok
+test_urgent_skip_questions (test_navigation.Navigation.test_urgent_skip_questions) ... ok
+test_apgar_preserved (test_priority.Receipt.test_apgar_preserved) ... ok
+test_guide_and_equipment_optional (test_priority.Receipt.test_guide_and_equipment_optional) ... ok
+test_individual_fold_and_navigation (test_priority.Receipt.test_individual_fold_and_navigation) ... ok
+test_initial_summary_and_fold (test_priority.Receipt.test_initial_summary_and_fold) ... ok
+test_new_dispatch_default_collapsed (test_priority.Receipt.test_new_dispatch_default_collapsed) ... ok
+test_no_special_no_group (test_priority.Receipt.test_no_special_no_group) ... ok
+test_receipt_precedes_optional_details (test_priority.Receipt.test_receipt_precedes_optional_details) ... ok
+test_scroll_requests_on_entry_only (test_priority.Receipt.test_scroll_requests_on_entry_only) ... ok
+test_baseline_neuro (test_supplement.SupplementalEvidence.test_baseline_neuro) ... ok
+test_correction (test_supplement.SupplementalEvidence.test_correction) ... ok
+test_diabetes (test_supplement.SupplementalEvidence.test_diabetes) ... ok
+test_exertional (test_supplement.SupplementalEvidence.test_exertional) ... ok
+test_extra_critical (test_supplement.SupplementalEvidence.test_extra_critical) ... ok
+test_extra_edit_removes_context (test_supplement.SupplementalEvidence.test_extra_edit_removes_context) ... ok
+test_initial_context_too (test_supplement.SupplementalEvidence.test_initial_context_too) ... ok
+test_no_downgrade (test_supplement.SupplementalEvidence.test_no_downgrade) ... ok
+test_no_false_exercise (test_supplement.SupplementalEvidence.test_no_false_exercise) ... ok
+test_provenance_and_handoff (test_supplement.SupplementalEvidence.test_provenance_and_handoff) ... ok
+test_tenderness_movement (test_supplement.SupplementalEvidence.test_tenderness_movement) ... ok
+test_user_example (test_supplement.SupplementalEvidence.test_user_example) ... ok
+
+----------------------------------------------------------------------
+Ran 71 tests in 1.983s
+
+OK
