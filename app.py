@@ -1,4 +1,4 @@
-# CATCH CATCHING PRO V4.0.3 — single file edition
+# CATCH CATCHING PRO V4.0.4 — single file edition
 # pip install streamlit
 import json
 
@@ -1597,6 +1597,52 @@ mark{background:#ffe1a0;color:#713f12;font-weight:800;padding:2px;border-radius:
 [class*="st-key-guide_pick_"] button{min-height:48px;text-align:left;justify-content:flex-start}
 [class*="st-key-field_guide"] button,[class*="st-key-field_receipt"] button{min-height:49px;text-align:center;justify-content:center}
 @media(max-width:640px){.block-container{padding-top:.8rem}.cc-hero{padding:12px 14px}.cc-hero p{font-size:.82rem}.cc-receipt{padding:12px 14px}.cc-dispatch{padding:13px}.cc-dispatch .cc-title{font-size:1.3rem}[data-testid="stHorizontalBlock"]:has([class*="st-key-nav_"]),[data-testid="stHorizontalBlock"]:has([class*="st-key-field_receipt"]),[data-testid="stHorizontalBlock"]:has([class*="st-key-menu_"]){flex-wrap:nowrap!important;gap:5px!important}[data-testid="stHorizontalBlock"]:has([class*="st-key-nav_"])>[data-testid="stColumn"],[data-testid="stHorizontalBlock"]:has([class*="st-key-field_receipt"])>[data-testid="stColumn"],[data-testid="stHorizontalBlock"]:has([class*="st-key-menu_"])>[data-testid="stColumn"]{width:0!important;min-width:0!important;flex:1 1 0!important}}
+
+/* V4.0.4: presentation first. Dispatch stays vertically ordered; field simulates a landscape tablet. */
+.block-container{padding-top:1.15rem;padding-bottom:1.2rem}
+.cc-hero{padding:13px 20px;margin-bottom:0;border-radius:14px}
+.cc-hero h1{font-size:2.1rem!important;line-height:1.18;margin:3px 0 5px}
+.cc-hero small{font-size:.82rem}.cc-hero p{font-size:1.05rem;font-weight:550}
+.cc-stage-instruction{font-size:1.13rem;line-height:1.5;font-weight:700;margin:0 0 .2rem}
+.cc-report{font-size:1.18rem;line-height:1.6;padding:12px 14px}
+.cc-review{background:#183550;color:#f8fafc;border-color:#6595c0;padding:14px 19px;margin:0}
+.cc-review .cc-kicker{font-size:.93rem;color:#b9dcff;opacity:1}
+.cc-review .cc-title{font-size:clamp(1.48rem,2.6vw,2rem);line-height:1.25;color:#fff}
+.cc-review .cc-diff{font-size:1.04rem;color:#e1efff;line-height:1.5}
+.cc-review .cc-disclaimer{font-size:.82rem;color:#b9dcff;margin-top:6px}
+.cc-dispatch .cc-title{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.25}
+.cc-dispatch .cc-kicker{font-size:.92rem}.cc-dispatch .cc-meta{font-size:1rem}
+.cc-note{font-size:1.2rem}.cc-note-label{font-size:.94rem}
+.cc-receipt{padding:10px 16px;margin:0;background:#10372e;border-color:#3a886a}
+.cc-receipt strong{font-size:1.32rem;line-height:1.2}.cc-receipt small{font-size:.83rem;color:#d4eee1}
+.cc-panel-heading{font-size:1.35rem;font-weight:800;letter-spacing:-.025em;margin:0 0 3px;line-height:1.3}
+.cc-panel-hint{font-size:.93rem;opacity:.9;margin:2px 0 5px}
+.stTextArea textarea,.stTextInput input{font-size:1.13rem!important;line-height:1.55!important}
+[data-testid="stCaptionContainer"]{font-size:.9rem!important;opacity:.94}
+[class*="st-key-nav_"] button{font-size:1rem;min-height:43px}
+[class*="st-key-next_"] button,[class*="st-key-send_dispatch"] button{min-height:54px;font-size:1.12rem;background:#bb3144!important;border-color:#bb3144!important;color:white!important}
+[class*="st-key-next_"] button:disabled,[class*="st-key-send_dispatch"] button:disabled{opacity:.48}
+[class*="st-key-foldq_"] button{font-size:1.1rem;min-height:46px;font-weight:800}
+[class*="st-key-answer_"] button{font-size:1.12rem;min-height:48px;border:1px solid #7f9ab4}
+[class*="st-key-answer_"] button[kind="primary"]{background:#235b88;color:#fff;border-color:#72b0e5}
+[class*="st-key-mode"] [data-testid="stMarkdownContainer"] p{font-size:1.13rem!important;font-weight:650;line-height:1.5}
+[class*="st-key-mode"] label{min-height:36px}
+[class*="st-key-quick_"] button{min-height:39px;font-size:.96rem;padding:.3rem .5rem}
+[class*="st-key-menu_"] button{min-height:50px;font-size:1.05rem}
+[class*="st-key-menu_"] button[kind="primary"]{background:#235b88;border-color:#72b0e5;color:#fff}
+/* Only the outer two columns are independently scrollable; inner controls are unaffected. */
+@media(min-width:900px){
+ [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .cc-left-pane):has(> [data-testid="stColumn"] .cc-right-pane){align-items:stretch;gap:1rem}
+ [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .cc-left-pane):has(> [data-testid="stColumn"] .cc-right-pane)>[data-testid="stColumn"]{min-width:0!important}
+ [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .cc-left-pane):has(> [data-testid="stColumn"] .cc-right-pane)>[data-testid="stColumn"]>div{max-height:max(380px,calc(100dvh - 350px));overflow-y:auto;overflow-x:hidden;padding:0 8px 4px 0;scrollbar-gutter:stable}
+ [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] [class*="st-key-field_receipt"]):has(> [data-testid="stColumn"] [class*="st-key-field_guide"]){display:none!important}
+}
+@media(max-width:899px){
+ [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .cc-left-pane):has(> [data-testid="stColumn"] .cc-right-pane){flex-wrap:wrap!important}
+ [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .cc-left-pane):has(> [data-testid="stColumn"] .cc-right-pane)>[data-testid="stColumn"]{width:100%!important;flex:1 1 100%!important;min-width:0!important}
+ [data-testid="stColumn"]:has(.cc-left-pane.cc-mobile-hidden),[data-testid="stColumn"]:has(.cc-right-pane.cc-mobile-hidden){display:none!important}
+}
+@media(max-width:640px){.cc-hero h1{font-size:1.65rem!important}.cc-hero p{font-size:.98rem}.cc-review .cc-title{font-size:1.45rem}[class*="st-key-nav_"] button{font-size:.76rem;min-height:42px}[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] [class*="st-key-answer_"]){flex-wrap:nowrap!important;gap:5px!important}[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] [class*="st-key-answer_"])>[data-testid="stColumn"]{min-width:0!important;width:0!important;flex:1 1 0!important}[class*="st-key-answer_"] button{font-size:1rem;padding:.35rem}}
 </style>'''  
 
 # Stage navigation: the draft and the last transmitted snapshot are independent.
@@ -1630,7 +1676,7 @@ def scroll_to_receipt(token):
         if (!hero) return;
         // Focus can restore an old scroll position, so blur only the old focused control.
         const active = d.activeElement;
-        if (active && active.tagName === 'BUTTON' && /전송|현장 대응/.test(active.textContent || '')) active.blur();
+        if (active && active.tagName === 'BUTTON') active.blur();
         hero.scrollIntoView({block:'start', behavior:'instant'});
         for (const el of d.querySelectorAll('[data-testid="stMain"], [data-testid="stAppViewContainer"], section.main')) {
           if (el.scrollTop > 0) el.scrollTop = 0;
@@ -1650,11 +1696,12 @@ def main():
     import streamlit as st
     from datetime import datetime, timezone, timedelta
     from uuid import uuid4
-    st.set_page_config(page_title='캐치캐칭 PRO V4.0.3',page_icon='🚑',layout='centered')
+    st.set_page_config(page_title='캐치캐칭 PRO V4.0.4',page_icon='🚑',layout='wide')
     st.markdown(STYLE,unsafe_allow_html=True)
     ss=st.session_state
     for k,v in dict(stage=0,call='',issued=None,draft={},section=None,field_saved={},apgar_saved={}).items():
         if k not in ss: ss[k]=v
+    st.markdown('<style>.block-container{max-width:'+('1560px' if ss.stage==3 else '880px')+'}</style>',unsafe_allow_html=True)
     def reset():
         for k in list(ss.keys()): del ss[k]
     def restore(key,value):
@@ -1662,7 +1709,7 @@ def main():
         return key
     def go(stage):
         if can_visit(stage,ss.call,ss.issued):
-            if stage==3 and ss.stage!=3: ss.scroll_receipt=uuid4().hex
+            if stage!=ss.stage: ss.scroll_receipt=uuid4().hex
             ss.stage=stage; st.rerun()
     def escape(s): return html.escape(str(s))
     def title(text): st.markdown('<div class="cc-title">'+escape(text)+'</div>',unsafe_allow_html=True)
@@ -1679,11 +1726,10 @@ def main():
             for i,(col,name) in enumerate(zip(cols,names)):
                 if col.button(name,key=f'nav_{i}',type='primary' if i==index else 'secondary',use_container_width=True,disabled=not can_visit(i,ss.call,ss.issued)):
                     if i!=index: go(i)
-            st.caption('단계 버튼을 눌러 자유롭게 이동하세요. 현장 대응은 지령 전송 후 열립니다.')
     def nav_footer(stage):
         left,right=st.columns(2)
         if stage>0 and left.button('← 이전 단계',key=f'back_{stage}',use_container_width=True): go(stage-1)
-        if stage<2 and right.button('다음 단계 →',key=f'next_{stage}',type='primary',use_container_width=True,disabled=not can_visit(stage+1,ss.call,ss.issued)): go(stage+1)
+        if stage<2 and right.button(['추가 질문 보기 →','종합 분석 보기 →'][stage],key=f'next_{stage}',type='primary',use_container_width=True,disabled=not can_visit(stage+1,ss.call,ss.issued)): go(stage+1)
     def link_banner(received=False):
         st.markdown('<div class="cc-link '+('cc-pulse' if received else '')+'"><div><span>🎧</span>119 상황실</div><div class="cc-arrow">➜</div><div><span>📟</span>현장 구급태블릿</div></div>',unsafe_allow_html=True)
     def send(r):
@@ -1695,7 +1741,7 @@ def main():
         ss.field_saved={}; ss.apgar_saved={}
         ss.scroll_receipt=uuid4().hex
         ss.stage=3; st.rerun()
-    def apgar():
+    def apgar(location='guide'):
         with st.expander('아프가 점수 계산 (선택)'):
             st.caption('출생 직후 평가용 · 1분 및 5분 · 소생술 판단 또는 지연에 사용하지 않음')
             labels=[('피부색',['청색/창백','몸통 분홍·사지 청색','전체 분홍']),('심박수',['없음','100 미만','100 이상']),('자극 반응',['없음','찡그림','울음/활발한 반응']),('근긴장도',['없음','사지 약간 굴곡','활발한 움직임']),('호흡',['없음','느림/불규칙','힘차게 울음'])]
@@ -1703,9 +1749,14 @@ def main():
                 with tab:
                     vals=[]
                     for i,(label,opts) in enumerate(labels):
-                        key=f'apgar:{ss.field_rev}:{t}:{i}'
-                        val=st.radio(label,[0,1,2],format_func=lambda x,opts=opts:f'{x}점 · {opts[x]}',index=None,key=restore(key,ss.apgar_saved.get(key)))
-                        ss.apgar_saved[key]=val; vals.append(val)
+                        shared=f'apgar:{ss.field_rev}:{t}:{i}'
+                        key=shared+':'+location
+                        def sync_apgar(widget_key=key,base=shared,loc=location):
+                            val=ss[widget_key]; ss.apgar_saved[base]=val
+                            other=base+':'+('priority' if loc=='guide' else 'guide')
+                            if other in ss: ss[other]=val
+                        val=st.radio(label,[0,1,2],format_func=lambda x,opts=opts:f'{x}점 · {opts[x]}',index=None,key=restore(key,ss.apgar_saved.get(shared)),on_change=sync_apgar)
+                        ss.apgar_saved[shared]=val; vals.append(val)
                     score=apgar_total(vals)
                     st.metric('아프가 점수',f'{score} / 10' if score is not None else '— / 10')
             st.caption('가이드북 p.45 / 표준지침 pp.284–285. 심박수 100은 2점으로 명확화.')
@@ -1734,13 +1785,20 @@ def main():
                 st.metric('CSTAT',f'{score:g} / 4' if score is not None else '— / 4')
                 if score is not None: st.write('중증도 양성 (2점 이상)' if score>=2 else '중증도 음성 · 뇌졸중 배제 불가')
                 st.caption('2023 표준지침 p.251 / 가이드북 p.20')
-    def render_guide():
-        st.subheader('현장응급처치 길라잡이')
-        st.caption('검색하거나 분류를 선택하세요. 상황실 판단과 별개로 열람할 수 있습니다.')
+    def render_guide(mobile_hidden=False):
+        st.markdown('<div class="cc-panel-heading cc-right-pane '+('cc-mobile-hidden' if mobile_hidden else '')+'">📖 현장응급처치 길라잡이</div><div class="cc-panel-hint">검색 또는 상황별 분류 · 필요할 때만 사용</div>',unsafe_allow_html=True)
         fs=ss.field_saved
         query=st.text_input('지침 검색',key=restore(f'guide_search:{ss.field_rev}',fs.get('guide_query','')),placeholder='임신, 흉통, 아프가, NTG…')
         fs['guide_query']=query
-        st.caption('검색어 입력 후 Enter 또는 다른 곳을 터치하면 결과가 갱신됩니다.')
+        st.caption('입력 후 Enter · 빠른 검색')
+        def quick_search(value):
+            ss[f'guide_search:{ss.field_rev}']=value
+            fs['guide_query']=value; fs['guide_name']=None; fs['guide_section']=None
+            for old_key in list(ss.keys()):
+                if old_key.startswith('guide_pick:'): del ss[old_key]
+        for row_no,pair in enumerate([['흉통','뇌졸중','저혈당','임신'],['분만','아프가','NTG','GCS']]):
+            for i,(col,word) in enumerate(zip(st.columns(4,gap='small'),pair)):
+                col.button(word,key=f'quick_{row_no}_{i}',use_container_width=True,on_click=quick_search,args=(word,))
         # A changed search returns to results instead of displaying a stale selected item.
         if fs.get('guide_last_query')!=query:
             fs['guide_last_query']=query; fs['guide_name']=None; fs['guide_section']=None
@@ -1757,7 +1815,7 @@ def main():
         selected=fs.get('guide_name')
         if selected not in results: selected=None; fs['guide_name']=None
         if not selected and results:
-            # One compact selector keeps even broad search results accessible on phones.
+            # A compact selector keeps broad search results accessible.
             choice=st.selectbox('관련 지침 선택',results,index=None,placeholder='검색 결과에서 선택하세요',key=restore(f'guide_pick:{ss.field_rev}:{guide_normalize(query)}:{fs.get("guide_group")}',None))
             if choice in results: fs['guide_name']=choice; fs['guide_section']=None; st.rerun()
         elif not results and query.strip():
@@ -1788,17 +1846,18 @@ def main():
             if entry['tool']: guide_tools(entry['tool'])
             st.caption('근거: '+entry['source'])
         st.caption('교육용 요약이며 완전한 처치 지침이 아닙니다. 현행 원문 및 의료지도 우선.')
-    st.markdown('<div '+('id="cc-field-top" ' if ss.stage==3 else '')+'class="cc-hero"><small>CATCH CATCHING PRO · V4.0.3</small><h1>'+('🎧 119 상황실' if ss.stage!=3 else '🚑 현장 구급태블릿')+'</h1><p>'+('신고 속 위험을 발견하고 필요한 질문을 안내합니다.' if ss.stage!=3 else '먼저 수신 지령을 확인하고, 필요한 정보만 펼쳐보세요.')+'</p></div>',unsafe_allow_html=True)
-    st.caption('교육용 규칙 기반 시제품 · 가상 신고만 입력 · 실제 출동 연동 없음')
-    if st.button('↻ 새 신고 시작',on_click=reset): pass
+    st.markdown('<div id="cc-field-top" class="cc-hero"><small>CATCH CATCHING PRO · V4.0.4</small><h1>'+('🎧 119 상황실' if ss.stage!=3 else '🚑 현장 구급태블릿')+'</h1><p>'+('신고 내용을 확인하고 현장에 전달합니다.' if ss.stage!=3 else '출동지령을 먼저 확인하고, 필요하면 길라잡이를 이용하세요.')+'</p></div>',unsafe_allow_html=True)
+    st.caption('교육용 시연 · 가상 신고만 입력 · 실제 출동 연동 없음')
+    if ss.stage!=3:
+        st.button('↻ 새 신고 시작',on_click=reset)
     nav_slot=st.empty()
     # Render navigation at the top after the visible widgets have saved their values.
     # This also preserves edits made immediately before pressing a navigation button.
     if not can_visit(ss.stage,ss.call,ss.issued): ss.stage=0
     stage=ss.stage
     if stage==0:
-        st.subheader('01 · 신고 내용')
-        text=st.text_area('신고 내용 입력',key=restore('call_input',ss.call),height=110,placeholder='신고자가 말한 내용을 자유롭게 입력하세요.')
+        st.markdown('<div class="cc-stage-instruction">01 · 신고자가 말한 내용을 그대로 입력하세요.</div>',unsafe_allow_html=True)
+        text=st.text_area('신고 내용 입력',key=restore('call_input',ss.call),height=100,placeholder='신고자가 말한 내용을 자유롭게 입력하세요.')
         ss.call=text
         old_rev=ss.draft.get('rev')
         ss.draft=draft_for_text(text,ss.draft)
@@ -1811,32 +1870,29 @@ def main():
     d=ss.draft; rev=d['rev']
     if stage in (0,1,2):
         if not text.strip():
-            st.info('신고 내용을 입력하면 위험 표현과 추가 질문이 나타납니다.')
-            st.caption('입력 후 다른 곳을 클릭하거나 Tab을 누르면 자동 분석됩니다.')
+            st.info('입력 후 바깥을 클릭하면 위험 표현을 분석합니다.')
         else:
             r=scan(text); qs=structured_questions(r)
             answers={qid:d['answers'].get(qid) for qid,_,_ in qs}
             extra=d['extra']
             f=integrate(text,qs,answers,extra)
-            st.caption('위치·연락처·의식·정상 호흡 우선 확인. 추가 질문으로 출동을 지연하지 않음.')
+            if stage==0: st.caption('위치·연락처·의식·정상 호흡 우선 확인 · 출동 지연 금지')
             alerts(f)
             if stage==0:
-                st.caption('입력 확정(Tab 또는 바깥 클릭) 시 자동 분석. 신고 문장이 바뀌면 이전 답변과 수동 판단은 초기화됩니다.')
+                if d['answers'] or ss.issued: st.caption('신고 원문을 수정하면 이전 답변과 수동 판단이 초기화됩니다.')
                 with st.container(border=True):
                     st.subheader('위험 표현 CATCH')
                     st.markdown('<div class="cc-report">'+highlight(text,r)+'</div>',unsafe_allow_html=True)
                     chips(sorted(r['active']))
                     if not r['active'] and not r['situations']: st.info('포착된 단서 부족 · 위험이 없다는 뜻은 아닙니다.')
                     for name in r['situations']: st.warning(name+' · 현장 주의사항 전달 대상')
-                    st.caption('신고자의 추측과 증상은 진단이 아닙니다.')
-                st.caption('위험 표현을 확인한 뒤 다음 단계로 이동하세요.')
+                    st.caption('포착된 표현은 확정 진단이 아닙니다.')
             elif stage==1:
-                st.subheader('02 · 핵심 추가 질문')
+                st.markdown('<div class="cc-stage-instruction">02 · 질문에 예·아니오·모름으로 답하세요.</div>',unsafe_allow_html=True)
                 with st.expander('01 신고 내용 · 확인됨',expanded=False):
                     st.markdown('<div class="cc-report">'+highlight(text,r)+'</div>',unsafe_allow_html=True)
                     chips(sorted(r['active']))
                     if st.button('신고 내용 수정',key='edit_summary_call_1',use_container_width=True): go(0)
-                st.caption('예 · 아니오 · 모름을 선택하면 질문이 접힙니다. + 버튼으로 다시 열 수 있습니다.')
                 old_answers=dict(d['answers']); answers=dict(old_answers)
                 fold=d.setdefault('q_fold',{})
                 opts=['예','아니오','모름']
@@ -1850,18 +1906,16 @@ def main():
                         if st.button(('−' if opened else '+')+f'  {i}. {label}  ·  {status}',key=f'foldq_{rev}_{qid}',use_container_width=True):
                             fold[qid]=not opened; changed=True
                         if opened:
-                            val=st.radio(f'{i}. {label}',opts,index=None,horizontal=True,label_visibility='collapsed',key=restore(f'q:{rev}:{qid}',prev))
-                            if val: answers[qid]=val
-                            else: answers.pop(qid,None)
-                            if val and val!=prev:
-                                fold[qid]=False; changed=True
+                            for j,(col,val) in enumerate(zip(st.columns(3,gap='small'),opts)):
+                                if col.button(val,key=f'answer_{rev}_{qid}_{j}',type='primary' if prev==val else 'secondary',use_container_width=True):
+                                    answers[qid]=val; fold[qid]=False; changed=True
                 d['answers']={qid:answers[qid] for qid,_,_ in qs if answers.get(qid)}
                 count=len(d['answers']); n=len(qs)
                 st.progress(count/n if n else 0.0)
-                st.caption(f'{count}/{n} 확인 · 모름은 확인 불가 · 미응답이어도 다음 단계로 이동 가능')
+                st.caption(f'{count}/{n} 확인 · 모름 = 확인 불가 · 긴급 시 질문 생략 가능')
                 extra=st.text_area('추가 답변 및 특이사항 (선택)',key=restore(f'extra:{rev}',d['extra']),placeholder='추가로 확인된 내용이 있다면 입력하세요.',height=80)
                 d['extra']=extra
-                st.caption('추가 답변은 종합 분석에 반영됩니다. 최종 판단에서도 수정할 수 있습니다.')
+                st.caption('종합 분석에 반영 · 최종 판단에서도 수정 가능')
                 f=integrate(text,qs,d['answers'],extra)
                 for msg in f['urgent']:
                     if msg not in r['urgent']: st.error(msg)
@@ -1871,9 +1925,9 @@ def main():
                 if n and count==n and any(not old_answers.get(qid) for qid,_,_ in qs):
                     go(2)
                 if changed: st.rerun()
-                st.caption('질문 확인을 마치면 자동으로 종합 분석으로 이동합니다. 긴급 시 답변을 생략하고 다음 단계로 이동하세요.')
             else:
-                st.subheader('03 · 최종 판단')
+                st.markdown('<div class="cc-stage-instruction">03 · 종합 분석을 검토하고 최종 판단하세요.</div>',unsafe_allow_html=True)
+                result_slot=st.empty()
                 with st.expander('01 신고 내용 · 펼쳐보기',expanded=False):
                     st.markdown('<div class="cc-report">'+highlight(text,r)+'</div>',unsafe_allow_html=True)
                     if st.button('신고 내용 수정',key='edit_summary_call_2',use_container_width=True): go(0)
@@ -1885,14 +1939,13 @@ def main():
                 with st.container(border=True):
                     st.markdown('**추가 답변 및 특이사항 · 종합 분석에 반영**')
                     extra=st.text_area('추가 답변 및 특이사항 (선택)',key=restore(f'extra:{rev}',d['extra']),placeholder='추가로 확인한 증상, 발생 시점, 기존 질환, 운동력, 정정 내용 등',height=80,label_visibility='collapsed')
-                    st.caption('입력 후 바깥을 터치하면 종합 분석이 갱신됩니다. 질문 생략 및 즉시 전송 가능.')
+                    st.caption('입력 후 바깥 클릭 → 종합 분석 갱신')
                 d['extra']=extra
                 f=integrate(text,qs,answers,extra)
                 for msg in f['urgent']:
                     if msg not in r['urgent']: st.error(msg)
                 ai=ai_review(f)
-                st.markdown('<div class="cc-review"><div class="cc-kicker">종합 분석 결과 · 자동 분석</div><div class="cc-title">'+escape(ai[1])+'</div>'+('<div>함께 감별: '+escape(' · '.join(ai[2]))+'</div>' if ai[2] else '')+'</div>',unsafe_allow_html=True)
-                st.caption('규칙 기반 분석 · 확정 진단 아님')
+                result_slot.markdown('<div class="cc-review"><div class="cc-kicker">종합 분석 결과</div><div class="cc-title">'+escape(ai[1])+'</div>'+('<div class="cc-diff">함께 감별: '+escape(' · '.join(ai[2]))+'</div>' if ai[2] else '')+'<div class="cc-disclaimer">규칙 기반 분석 · 확정 진단 아님</div></div>',unsafe_allow_html=True)
                 if extra.strip():
                     with st.container(border=True):
                         st.markdown('**추가 답변 분석 반영**')
@@ -1907,9 +1960,8 @@ def main():
                         lines(f['context_questions']); st.caption('출동 또는 긴급 대응을 지연하지 않습니다.')
                 for c in f['conflicts']: st.warning('재확인: '+c)
                 st.subheader('접보요원 최종 판단')
-                st.caption('분석 결과를 유지하거나, 직접 변경하거나, 판단을 보류할 수 있습니다. 놓친 특수상황도 추가하세요.')
                 with st.container(border=True):
-                    mode=st.radio('전달할 판단',list(MODES),format_func=MODES.get,key=restore(f'mode:{rev}',d['mode']))
+                    mode=st.radio('전달할 판단',list(MODES),format_func=MODES.get,key=restore(f'mode:{rev}',d['mode']),label_visibility='collapsed')
                     d['mode']=mode
                     manual=None
                     if mode=='change':
@@ -1918,7 +1970,7 @@ def main():
                         manual=st.selectbox('직접 지정할 추정질환',dxopts,index=None,format_func=dx_label,placeholder='질환 또는 기타를 선택하세요',key=restore(f'manual:{rev}',prev))
                         d['manual_dx']=manual
                     with st.expander('특수상황 직접 추가 (선택)',expanded=bool(d['risks'])):
-                        st.caption('분석에서 놓친 상황을 추가합니다. 자동 경고는 삭제되지 않습니다.')
+                        st.caption('여러 상황을 선택할 수 있습니다. 기존 긴급 경고는 유지됩니다.')
                         risks=st.multiselect('추가할 상황',list(SITUATIONS),key=restore(f'risks:{rev}',d['risks']))
                     d['risks']=risks
                     note=st.text_area('접보요원 추가 전달사항 (선택)',key=restore(f'note:{rev}',d['note']),height=80,placeholder='위험이 해소되었거나 전달할 내용이 있다면 입력하세요.')
@@ -1933,7 +1985,6 @@ def main():
                     else: st.info('직접 지정할 질환을 선택하거나 판단 보류를 선택하세요.')
                 ss.draft=d
                 link_banner()
-                st.caption('신고 원문 · 추가 확인 · 접보요원 판단 · 위험정보를 함께 전달합니다. (시연)')
                 if st.button('📡 현장 구급태블릿으로 전송',type='primary',use_container_width=True,disabled=not ready,key='send_dispatch'): send(preview)
         ss.draft=d
         nav_footer(stage)
@@ -1950,15 +2001,14 @@ def main():
             if guide_open: ss.field_saved['guide_open']=False; ss.scroll_receipt=uuid4().hex; st.rerun()
         if right.button('📖 응급처치 길라잡이',key='field_guide',type='primary' if guide_open else 'secondary',use_container_width=True):
             if not guide_open: ss.field_saved['guide_open']=True; ss.scroll_receipt=uuid4().hex; st.rerun()
-        if guide_open:
-            st.caption('수신 지령: '+r['final_label']+' · 출동지령 버튼으로 복귀')
-            render_guide()
-        else:
+        receipt_col,guide_col=st.columns([1,1],gap='medium')
+        with receipt_col:
+            st.markdown('<div class="cc-panel-heading cc-left-pane '+('cc-mobile-hidden' if guide_open else '')+'">📟 상황실 전달내용</div>',unsafe_allow_html=True)
             with st.container(border=True):
                 summary='<div class="cc-dispatch"><div class="cc-kicker">119 상황실 최종 전달 판단</div><div class="cc-title">'+escape(r['final_label'])+'</div><div class="cc-meta">접보요원: '+escape(MODES[r['decision_mode']])+'</div>'
-                summary+='<div class="cc-kicker" style="margin-top:14px">신고 내용</div><div class="cc-report">'+highlight(r.get('original',r['text']),r)+'</div>'
                 if r.get('added'): summary+='<div class="cc-note"><span class="cc-note-label">신고자 추가 답변 및 특이사항</span>'+escape(r['added'])+'</div>'
                 if r['operator_note']: summary+='<div class="cc-note"><span class="cc-note-label">접보요원 추가 전달사항</span>'+escape(r['operator_note'])+'</div>'
+                summary+='<div class="cc-kicker" style="margin-top:14px">신고 내용</div><div class="cc-report">'+highlight(r.get('original',r['text']),r)+'</div>'
                 if r['decision_mode']=='accept' and r['ai_result'][2]: summary+='<div class="cc-meta" style="margin-top:12px">함께 감별: '+escape(' · '.join(r['ai_result'][2]))+'</div>'
                 st.markdown(summary+'</div>',unsafe_allow_html=True)
                 with st.expander('신고 및 자동 분석 · 추가 확인 기록',expanded=False):
@@ -1979,7 +2029,6 @@ def main():
                         ss.field_saved['priority_open']=not opened; st.rerun()
                     if not opened:
                         chips(list(r['situations']))
-                        st.caption('필요하면 눌러서 주의사항을 확인하세요.')
                     else:
                         for i,name in enumerate(r['situations']):
                             items,eq,src=special_details(name)
@@ -1990,8 +2039,7 @@ def main():
                                 if name in r['manual_risks']: st.caption('접보요원 직접 지정'+(' · 자동 포착에도 포함' if name in r['ai_situations'] else ''))
                                 if item_open:
                                     lines(items,warn=True); st.caption(src)
-                                    if name=='신생아 관련 상황': apgar()
-                        st.caption('필요한 항목만 펼쳐 확인하세요. 체크나 입력은 필수가 아닙니다.')
+                                    if name=='신생아 관련 상황': apgar('priority')
             equipment=dispatch_equipment(r)
             if equipment:
                 with st.container(border=True):
@@ -2004,13 +2052,16 @@ def main():
                     else:
                         chips(equipment)
                         st.caption('지침 기반 제안 · 공식 필수 목록 아님 · 기본 장비는 기존 절차대로 준비')
-            st.caption('응급처치 길라잡이는 선택사항입니다. 위 버튼으로 필요한 지침을 검색하세요. 질환 선택이나 입력은 필수가 아닙니다.')
-        if st.button('↑ 수신 지령 맨 위로 이동',key='receipt_top',use_container_width=True):
+        with guide_col:
+            render_guide(mobile_hidden=not guide_open)
+        back_col,top_col,new_col=st.columns([2,1,1],gap='small')
+        if back_col.button('← 상황실 최종 판단으로 돌아가기',use_container_width=True,disabled=not bool(ss.call.strip())): go(2)
+        if top_col.button('↑ 맨 위로',key='receipt_top',use_container_width=True):
             ss.scroll_receipt=uuid4().hex; st.rerun()
-        if st.button('← 상황실 최종 판단으로 돌아가기',use_container_width=True,disabled=not bool(ss.call.strip())): go(2)
+        new_col.button('↻ 새 신고',key='field_reset',on_click=reset,use_container_width=True)
     steps(stage,nav_slot)
-    if stage==3 and ss.get('scroll_receipt'):
+    if ss.get('scroll_receipt'):
         scroll_to_receipt(ss.pop('scroll_receipt'))
-    st.divider(); st.caption('임상 정확도 미검증 · 실제 출동·처치에 사용 금지 · 개인정보 입력 금지 · 2023 표준지침 및 가이드북 기반 요약 · 현행 지침 확인 필요')
+    st.caption('임상 정확도 미검증 · 실제 출동·처치 및 개인정보 입력 금지 · 2023 표준지침·가이드북 요약 · 현행 지침 확인 필요')
 
 if __name__=='__main__': main()
